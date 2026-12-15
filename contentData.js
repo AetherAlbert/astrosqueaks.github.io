@@ -164,6 +164,14 @@ export const buildingsData = [
     with my pets or doing a craft!
   </p>
 
+  <p>
+  <a href="https://www.linkedin.com/in/aether-albert/" target="_blank">
+  Visit my Linkden 
+  </a>
+  <a href="https://github.com/AetherAlbert" target="_blank">
+  Visit my Github 
+  </a>
+  </p>
   <div class="skill-tags">
     <span>Technical Art</span>
     <span>UI / UX Design</span>
